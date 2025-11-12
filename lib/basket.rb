@@ -19,13 +19,6 @@ class Basket
     subtotal = calculate_subtotal
     discount = calculate_total_discount
     delivery = @delivery_rule.calculate(subtotal - discount)
-    (subtotal - discount + delivery).round(2)
-  end
-
-  def summary
-    subtotal = calculate_subtotal
-    discount = calculate_total_discount
-    delivery = @delivery_rule.calculate(subtotal - discount)
     total_price = subtotal - discount + delivery
 
     puts "🛒 Basket Summary"

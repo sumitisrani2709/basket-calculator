@@ -29,6 +29,6 @@ class Main
     @product_codes.each { |code| basket.add(code) }
 
     # Display final summary of the basket
-    basket.summary
+    basket.total
   end
 end
